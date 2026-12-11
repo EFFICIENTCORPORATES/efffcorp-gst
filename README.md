@@ -221,7 +221,7 @@ To use the function
 ```
 from gst import gst_utilities
 
-gst_utilities.gstchecksum("07AAAAT7798M2ZK")
+gst_utilities.gstchecksum("27ABCDE1234F1Z0")
 ```
 
 Output:
@@ -230,11 +230,13 @@ Output:
 ```
 from gst import gst_utilities
 
-gst_utilities.gstchecksum("07AAAAT7798M2ZW")
+gst_utilities.gstchecksum("27ABCDE1234F1Z9")
 ```
 Output:
 'Check Sum MISMATCH'
 
+
+> The GST numbers and PAN below are made-up examples (PAN `ABCDE1234F`), not real registrations.
 
 ###4. Find out the last Correct Check sum for given 14 digit number
 
@@ -245,18 +247,18 @@ The Input should be at least 14 digit long. (pAssing even 15 digit will give the
 ```
 from gst import gst_utilities
 
-gst_utilities.getgstcheck("07AAAAT7798M2Z")
+gst_utilities.getgstcheck("27ABCDE1234F1Z")
 ```
 
-Output: K
+Output: 0
 
 ```
 from gst import gst_utilities
 
-gst_utilities.getgstcheck("07AAAAT7798M2ZK")
+gst_utilities.getgstcheck("27ABCDE1234F1Z0")
 ```
 
-Output: K
+Output: 0
 
 ***Please note that this will only return whether the GST Number is Valid or Invalid.
 It wont return the status of the GST Number like Suspended, Cancelled, Inactive***
@@ -275,9 +277,9 @@ So, simply do the below:
 ```
 from gst import gst_utilities
 
-gst_utilities.extract_pan("07AAAAT7798M2ZW")
+gst_utilities.extract_pan("27ABCDE1234F1Z9")
 ```
-Output: 'AAAAT7798M'
+Output: 'ABCDE1234F'
 
 
 ## License
